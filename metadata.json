@@ -1,0 +1,6 @@
+{
+  "name": "HOCO. Technology | Global Portal & Catalog",
+  "description": "Portal y catálogo oficial de HOCO. Technology: accesorios móviles de vanguardia, audio Hi-Fi, carga rápida GaN, smartwatches, soporte para auto y distribución internacional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
